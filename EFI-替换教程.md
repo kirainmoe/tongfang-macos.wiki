@@ -19,7 +19,7 @@
 
 打开 Clover Configurator，点击左边 Tools 下的 Mount EFI 选项卡，然后在右边的 Efi Partition，找到你的 EFI 分区（通常是 U 盘或硬盘上的，请使用盘名确认），点击 Mount Partition，并输入密码。
 
-![](https://note.youdao.com/yws/public/resource/0ebe9470eeaee01e137b9504ceca78db/xmlnote/2AE675D2AFC8483CB8C06B6816121EB6/188)
+![](https://note.youdao.com/yws/public/resource/0ebe9470eeaee01e137b9504ceca78db/xmlnote/2AE675D2AFC8483CB8C06B6816121EB6/188?23333)
 
 此时你可以在 Finder 中看到 EFI 分区。
 
@@ -30,7 +30,7 @@
 
 终端执行命令 diskutil list，并找到 EFI 分区及其 ID (identifier), 例如我这里是 disk2s1:
 
-![](https://note.youdao.com/yws/public/resource/0ebe9470eeaee01e137b9504ceca78db/xmlnote/1E53BC8FADEE434185727F9864A3E637/229)
+![](https://note.youdao.com/yws/public/resource/0ebe9470eeaee01e137b9504ceca78db/xmlnote/1E53BC8FADEE434185727F9864A3E637/229?2333)
 
 注意，如果你的 macOS 与你的 ESP 分区不在同一个硬盘中，那么你可能会找到多个 EFI 分区，请通过盘名找到你的目标 EFI 分区。
 
@@ -60,7 +60,7 @@ sudo mount_msdos /dev/disk2s1 ~/mnt
 
 **删除 EFI/CLOVER 中的所有文件（先删除是为了防止文件夹覆盖导致留下不必要的内容）**，用第一步下载的文件替换掉它们。完成之后，你的 CLOVER 文件夹应该像这样：
 
-![](https://note.youdao.com/yws/public/resource/0ebe9470eeaee01e137b9504ceca78db/xmlnote/9924F608367045898D80C3A7F7FAF11F/215)
+![](https://note.youdao.com/yws/public/resource/0ebe9470eeaee01e137b9504ceca78db/xmlnote/9924F608367045898D80C3A7F7FAF11F/215?2333)
 
 **注意，如果你的 EFI 文件夹在 U 盘上，那么你还需要将 CLOVER 文件夹下的 CLOVERX64.efi 复制到上一层目录的 BOOT 中，并更名为 bootx64.efi .**
 
