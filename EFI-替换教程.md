@@ -61,7 +61,9 @@ sudo mount_msdos /dev/disk2s1 ~/mnt
 
 ## STEP4. 替换掉 CLOVER 文件夹中的所有文件
 
-**删除 EFI/CLOVER 中的所有文件（先删除是为了防止文件夹覆盖导致留下不必要的内容）**，用第一步下载的文件替换掉它们。完成之后，你的 CLOVER 文件夹应该像这样：
+**删除 EFI/CLOVER 中的所有文件（先删除是为了防止文件夹覆盖导致留下不必要的内容）**，用第一步下载的文件替换掉它们。**如果你的机型是 KP7(5)GC/EC/GE, 你需要删除现有的 config.plist 并将 config-kp7ec-kp7gc.plist 更名为 config.plist.**
+
+完成之后，你的 CLOVER 文件夹应该像这样：
 
 ![](https://note.youdao.com/yws/public/resource/0ebe9470eeaee01e137b9504ceca78db/xmlnote/9924F608367045898D80C3A7F7FAF11F/215?2333)
 
@@ -110,7 +112,11 @@ sudo sh -c "$(curl -fsSL https://raw.githubusercontent.com/kirainmoe/hasee-z7-kp
 
 ![](https://note.youdao.com/yws/public/resource/0ebe9470eeaee01e137b9504ceca78db/xmlnote/WEBRESOURCEc140e09f6830697da896ac671884afc5/277)
 
-将第一步下载得到的所有文件拖进 CLOVER 文件夹中，完成后你的 EFI 文件夹应该像这样：
+将第一步下载得到的所有文件拖进 CLOVER 文件夹中。
+
+**如果你的机型是 KP7(5)GC/EC/GE, 你需要删除现有的 config.plist 并将 config-kp7ec-kp7gc.plist 更名为 config.plist.**
+
+完成后你的 EFI 文件夹应该像这样：
 
 ![](https://note.youdao.com/yws/public/resource/0ebe9470eeaee01e137b9504ceca78db/xmlnote/WEBRESOURCE422b4574b9704bc3f8c5177c0fee3e81/281)
 
