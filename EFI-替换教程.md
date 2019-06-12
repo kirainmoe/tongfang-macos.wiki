@@ -9,9 +9,12 @@
 
 ## STEP 1. 下载最新 EFI 压缩文件
 
-下载地址：https://github.com/kirainmoe/hasee-z7-kp7gz-macos/archive/master.zip
+- Z7(m)-KP7/5(G)Z：https://github.com/kirainmoe/hasee-tongfang-macos/archive/master.zip
+- Z7(m)-KP7/5(E)C：https://github.com/kirainmoe/hasee-tongfang-macos/archive/kp7ec.zip
+- Z7(m)-KP7/5(G)C：https://github.com/kirainmoe/hasee-tongfang-macos/archive/kp7gc.zip
+- Z7-CT7GK/G7-CT7VK：https://github.com/kirainmoe/hasee-tongfang-macos/archive/ct7gk.zip
 
-得到 master.zip，解压，你应该看到解压出的文件夹中有如下内容：
+得到对应机型的压缩包，解压，你应该看到解压出的文件夹中有如下内容：
 
 ![](https://note.youdao.com/yws/public/resource/0ebe9470eeaee01e137b9504ceca78db/xmlnote/E81C5DB49FE84878BDD3CA3EBD174ADE/178)
 
@@ -88,8 +91,12 @@ sudo sh -c "$(curl -fsSL https://raw.githubusercontent.com/kirainmoe/hasee-z7-kp
 
 ## STEP 1. 下载最新 EFI 压缩文件和所需软件
 
-同样在这里下载：https://github.com/kirainmoe/hasee-z7-kp7gz-macos/archive/master.zip
-得到 master.zip，解压，你应该看到解压出的文件夹中有如下内容：
+- Z7(m)-KP7/5(G)Z：https://github.com/kirainmoe/hasee-tongfang-macos/archive/master.zip
+- Z7(m)-KP7/5(E)C：https://github.com/kirainmoe/hasee-tongfang-macos/archive/kp7ec.zip
+- Z7(m)-KP7/5(G)C：https://github.com/kirainmoe/hasee-tongfang-macos/archive/kp7gc.zip
+- Z7-CT7GK/G7-CT7VK：https://github.com/kirainmoe/hasee-tongfang-macos/archive/ct7gk.zip
+
+得到对应机型的压缩包，解压，你应该看到解压出的文件夹中有如下内容：
 
 ![](https://note.youdao.com/yws/public/resource/0ebe9470eeaee01e137b9504ceca78db/xmlnote/E81C5DB49FE84878BDD3CA3EBD174ADE/178)
 
