@@ -22,7 +22,9 @@
 
 # 对于第一种情况
 
-你可以直接在 macOS 下选中整块硬盘, 然后抹掉为 APFS 格式，不需要创建 ESP 分区等。
+你可以直接在 macOS 下选中整块硬盘, 然后抹掉为 APFS 格式，不需要创建 ESP 分区等。如图所示：
+
+![QQ20190919-192735.png](https://i.loli.net/2019/09/19/xSjlIEdTPfpUAqK.png)
 
 # 对于第二种情况
 
@@ -50,14 +52,24 @@
 
 > 那么你可能会问，删除这个分区有什么影响吗？删除该分区之后会导致 Windows 自带的 RE 环境失效，但是我想你也用不到，Windows 系统挂了的时候，多数人会选择使用 PE  修复.
 
-如果不存在 MSR 分区，那么你需要将已有的 ESP 分区删除，然后再磁盘末尾空闲空间重建一个 200M 以上的 ESP 分区（你可以从你准备安装 macOS 的那部分空间中划分出来一些），然后按下文的指引重建引导。
+如果不存在 MSR 分区，那么你需要将已有的 ESP 分区删除，然后再磁盘末尾空闲空间重建一个 200M 以上的 ESP 分区（你可以从你准备安装 macOS 的那部分空间中划分出来一些），操作完成后你的分区结构会类似下图（Windows 在前，200m+ 的 ESP 分区和 macOS 安装分区在后）。然后按下文的指引重建引导。
+
+![QQ20190919-193029.png](https://i.loli.net/2019/09/19/sJr5wVL4dm7PTBe.png)
 
 # 重建 Windows UEFI 引导 
 
-在 PE 下找到你的 Windows 安装分区和 ESP 分区的盘符,确保这两个分区在文件资源管理器中可见（如果不可见请为 DiskGenius 工具为不可见的分区分配盘符）. 下面我们假设 Windows 安装分区盘符为 C:，ESP 分区盘符 X: 。打开命令提示符（cmd），执行以下命令：
+在 PE 下找到你的 Windows 安装分区和 ESP 分区的盘符,确保这两个分区在文件资源管理器中可见（如果不可见请为 DiskGenius 工具为不可见的分区分配盘符）. 下面我们假设 Windows 安装分区盘符为 C:，ESP 分区盘符 V: , 如图所示。
+
+![QQ20190919-193409.png](https://i.loli.net/2019/09/19/e8G9fslqSUMijOk.png)
+
+打开命令提示符（cmd），执行以下命令：`bcdboot 你的系统盘盘符:\Windows /s 你的ESP分区盘符 /f uefi /l zh-cn`，如：
 
 ```cmd
-bcdboot C:\Windows /s X: /f uefi /l zh-cn
+bcdboot C:\Windows /s V: /f uefi /l zh-cn
 ```
 
-将 C: 和 X: 分别替换为你的盘符即可。当然你也可以使用 PE 下的图形化工具修复引导。
+![QQ20190919-193608.png](https://i.loli.net/2019/09/19/KA2tqv9hr1E7Lkf.png)
+
+将 C: 和 V: 分别替换为你的盘符即可。
+
+> Tips: 当然你也可以使用 PE 下的图形化工具修复引导。
