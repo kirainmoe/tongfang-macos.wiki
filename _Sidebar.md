@@ -31,3 +31,5 @@
 ## Community Support
 
 [神舟战神黑苹果交流反馈群(QQ): 833022235](https://jq.qq.com/?_wv=1027&k=5G82zlQ)
+
+[社区安装服务](https://github.com/kirainmoe/hasee-tongfang-macos/wiki/%E7%A4%BE%E5%8C%BA%E6%9C%8D%E5%8A%A1)
