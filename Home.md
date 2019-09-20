@@ -3,8 +3,6 @@
 </p>
 <h1 align="center">macOS on Hasee Tongfang Laptops</h1>
 
-# Guide
-
 ## Before Install
 
 [安装前须知](https://github.com/kirainmoe/hasee-tongfang-macos/wiki/%E5%AE%89%E8%A3%85%E5%89%8D%E9%A1%BB%E7%9F%A5)
@@ -31,11 +29,15 @@
 
 ## Queries
 
-// Todo
+[提问须知](https://github.com/kirainmoe/hasee-tongfang-macos/wiki/%E5%AE%89%E8%A3%85%E5%89%8D%E9%A1%BB%E7%9F%A5#%E9%81%87%E5%88%B0%E9%97%AE%E9%A2%98)
 
-## Contribute
+[提问通道](https://github.com/kirainmoe/hasee-tongfang-macos/issues/new)
 
-// Todo
+## Community Support
+
+[神舟战神黑苹果交流反馈群(QQ): 833022235](https://jq.qq.com/?_wv=1027&k=5G82zlQ)
+
+<img src="https://camo.githubusercontent.com/d409817af844860b5568a751a395a7eed37fdb68/68747470733a2f2f7773332e73696e61696d672e636e2f6c617267652f396631313337623167793167316868366e686b38676a32306630306b6b7439752e6a7067" width="300px">
 
 ## License & Donation
 
