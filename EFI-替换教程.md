@@ -1,4 +1,4 @@
-**在 EFI 替换之前，请确保你已经安装好系统，并能够进入桌面。如果你要添加  UEFI 启动项，则你需要在 Windows 下进行操作。**
+在 EFI 替换之前，请确保你已经安装好系统，并能够进入桌面。**如果你要添加  UEFI 启动项，则你需要在 Windows 下进行操作。**
 
 **如果你想从 U 盘引导 Clover 转换到硬盘引导，请看在 Windows 下替换的操作部分。**
 
@@ -9,12 +9,9 @@
 
 ## STEP 1. 下载最新 EFI 压缩文件
 
-- Z7(m)-KP7/5(G)Z：https://github.com/kirainmoe/hasee-tongfang-macos/archive/master.zip
-- Z7(m)-KP7/5(E)C：https://github.com/kirainmoe/hasee-tongfang-macos/archive/kp7ec.zip
-- Z7(m)-KP7/5(G)C：https://github.com/kirainmoe/hasee-tongfang-macos/archive/kp7gc.zip
-- Z7-CT7GK/G7-CT7VK：https://github.com/kirainmoe/hasee-tongfang-macos/archive/ct7gk.zip
+[下载地址](https://github.com/kirainmoe/hasee-tongfang-macos/releases)
 
-得到对应机型的压缩包，解压，你应该看到解压出的文件夹中有如下内容：
+得到对应机型的压缩包，解压，你应该看到解压出的文件夹中有类似下面的结构：
 
 ![](https://note.youdao.com/yws/public/resource/0ebe9470eeaee01e137b9504ceca78db/xmlnote/E81C5DB49FE84878BDD3CA3EBD174ADE/178)
 
@@ -84,19 +81,16 @@ sudo mount_msdos /dev/disk2s1 ~/mnt
 
 终端执行以下命令：
 ```shell
-sudo sh -c "$(curl -fsSL https://raw.githubusercontent.com/kirainmoe/hasee-z7-kp7gz-macos/master/Addons/optimize.sh)"
+sudo sh -c "$(curl -fsSL https://raw.githubusercontent.com/kirainmoe/hasee-tongfang-macos/master/Addons/optimize.sh)"
 ```
 
 # 在 Windows 下替换
 
 ## STEP 1. 下载最新 EFI 压缩文件和所需软件
 
-- Z7(m)-KP7/5(G)Z：https://github.com/kirainmoe/hasee-tongfang-macos/archive/master.zip
-- Z7(m)-KP7/5(E)C：https://github.com/kirainmoe/hasee-tongfang-macos/archive/kp7ec.zip
-- Z7(m)-KP7/5(G)C：https://github.com/kirainmoe/hasee-tongfang-macos/archive/kp7gc.zip
-- Z7-CT7GK/G7-CT7VK：https://github.com/kirainmoe/hasee-tongfang-macos/archive/ct7gk.zip
+[下载地址](https://github.com/kirainmoe/hasee-tongfang-macos/releases)
 
-得到对应机型的压缩包，解压，你应该看到解压出的文件夹中有如下内容：
+得到对应机型的压缩包，解压，你应该看到解压出的文件夹中有类似下面的结构：
 
 ![](https://note.youdao.com/yws/public/resource/0ebe9470eeaee01e137b9504ceca78db/xmlnote/E81C5DB49FE84878BDD3CA3EBD174ADE/178)
 
@@ -120,8 +114,6 @@ sudo sh -c "$(curl -fsSL https://raw.githubusercontent.com/kirainmoe/hasee-z7-kp
 ![](https://note.youdao.com/yws/public/resource/0ebe9470eeaee01e137b9504ceca78db/xmlnote/WEBRESOURCEc140e09f6830697da896ac671884afc5/277)
 
 将第一步下载得到的所有文件拖进 CLOVER 文件夹中。
-
-**如果你的机型是 KP7(5)GC/EC/GE, 你需要删除现有的 config.plist 并将 config-kp7ec-kp7gc.plist 更名为 config.plist.**
 
 完成后你的 EFI 文件夹应该像这样：
 
