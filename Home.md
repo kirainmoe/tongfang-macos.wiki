@@ -19,6 +19,9 @@
 
 [调整 ESP 分区和重建 Windows 引导的教程](https://github.com/kirainmoe/hasee-tongfang-macos/wiki/%E8%B0%83%E6%95%B4-ESP-%E5%88%86%E5%8C%BA%E5%92%8C%E9%87%8D%E5%BB%BA-Windows-%E5%BC%95%E5%AF%BC)
 
+
+[在 macOS 下屏蔽三星 PM981 NVMe 固态硬盘](https://github.com/kirainmoe/hasee-tongfang-macos/wiki/%E5%9C%A8-macOS-%E4%B8%8B%E5%B1%8F%E8%94%BD%E4%B8%89%E6%98%9F-PM981-NVMe-%E5%9B%BA%E6%80%81%E7%A1%AC%E7%9B%98)
+
 ## Post Install
 
 [安装后的常见问题解答](https://github.com/kirainmoe/hasee-tongfang-macos/wiki/%E5%AE%89%E8%A3%85%E5%90%8E%E7%9A%84%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94)
