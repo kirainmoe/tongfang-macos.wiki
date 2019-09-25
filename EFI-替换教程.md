@@ -9,7 +9,7 @@
 
 ## STEP 1. 下载最新 EFI 压缩文件
 
-[下载地址](https://github.com/kirainmoe/hasee-tongfang-macos/releases)
+[下载地址](https://efi.kirainmoe.com/)
 
 得到对应机型的压缩包，解压，你应该看到解压出的文件夹中有类似下面的结构：
 
@@ -88,7 +88,7 @@ sudo sh -c "$(curl -fsSL https://raw.githubusercontent.com/kirainmoe/hasee-tongf
 
 ## STEP 1. 下载最新 EFI 压缩文件和所需软件
 
-[下载地址](https://github.com/kirainmoe/hasee-tongfang-macos/releases)
+[下载地址](https://efi.kirainmoe.com/)
 
 得到对应机型的压缩包，解压，你应该看到解压出的文件夹中有类似下面的结构：
 
