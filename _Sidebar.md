@@ -6,7 +6,7 @@
 
 [macOS 简明安装教程](https://github.com/kirainmoe/hasee-tongfang-macos/wiki/macOS-%E5%AE%89%E8%A3%85%E7%AE%80%E6%98%8E%E6%95%99%E7%A8%8B)
 
-[各机型配置文件下载地址](https://github.com/kirainmoe/hasee-tongfang-macos/releases)
+[各机型配置文件下载地址](https://efi.kirainmoe.com/)
 
 [EFI 替换教程](https://github.com/kirainmoe/hasee-tongfang-macos/wiki/EFI-%E6%9B%BF%E6%8D%A2%E6%95%99%E7%A8%8B)
 
